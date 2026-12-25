@@ -24,6 +24,7 @@
 
 ```bash
 pip install selenium
+```
 
 ## 已打包程式操作
-'按照終端要求操作'
+按照終端要求操作
