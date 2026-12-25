@@ -1,5 +1,7 @@
-# SchoolWar DFS 自動點擊腳本 (`dfs.py`)
+## 本專案使用輔助ai:Gemini、Claude、Kimi、Chatgpt、Qwen、Grok
+# SchoolWar DFS 自動點擊腳本 (`schoolwar.py`)
 
+**以下文字由gemini生成**
 這是一個針對「全台學校領土戰」（`https://schoolwar.yunhaigames.com`）的自動化腳本，使用 Python + Selenium 搭配 Chrome CDP 真實滑鼠事件 (`Input.dispatchMouseEvent`) 運作。腳本會讀取地圖上的節點與道路連線建立圖結構，並以 DFS（深度優先搜尋）方式自動尋找並切換可攻擊目標（`.node.can`）。
 
 > **免責聲明**：本腳本僅供學習與個人測試研究使用。使用自動化程式可能違反遊戲服務條款，請自行評估風險並遵守網站規範。
@@ -28,3 +30,4 @@ pip install selenium
 
 ## 已打包程式操作
 按照終端要求操作
+
